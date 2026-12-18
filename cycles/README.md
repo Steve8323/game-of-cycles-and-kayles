@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Counting proof
 
-At 20 vertices the parity rule fails less than once in a thousand. On uniformly sampled unlabelled trees its error converges exponentially to ½.
+On uniform random unlabelled n-vertex trees, predicting a second-player win exactly when the non-pendant edge count is even fails with probability 1/2 + O(θ^n), θ < 1.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/cycles) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
