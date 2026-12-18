@@ -1,0 +1,15 @@
+15-vertex gadgets (markable edges, Grundy): spider (11, 0), star (0, 0)
+Unrooted counts agree with Xu Table 2 through n=20.
+Signed and ordinary rooted coefficients checked through 60
+R[15], A[15] = 87811 87809
+legs (1, 3, 7) (m,g) (11, 0) special roots [1, 5, 13]
+legs (1, 4, 6) (m,g) (11, 0) special roots [1, 6, 13]
+legs (1, 2, 3, 4) (m,g) (10, 0) special roots [1, 4, 8, 13]
+legs (0, 1, 3, 6) (m,g) (10, 0) special roots [0, 2, 6, 13]
+r15 87811 analytic inequalities passed
+unlabelled 100000000 absolute error below 1/2500
+unlabelled 120000000 absolute error below 1/100000000
+labelled 10000000 absolute error below 6/1000000
+labelled 1000000 absolute error below 13/1000 by inclusion-exclusion
+labelled 2000000 absolute error below 33/100000 by inclusion-exclusion
+labelled 5000000 absolute error below 3/500000000 by inclusion-exclusion
