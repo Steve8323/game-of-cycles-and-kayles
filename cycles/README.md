@@ -14,4 +14,4 @@ python3 -BS replay.py &&
 python3 -BS bounds.py
 ```
 
-AI-assisted research preprint. Internal verification only. See the repository license for reuse.
+Research preprint. Internal verification only. See the repository license for reuse.
